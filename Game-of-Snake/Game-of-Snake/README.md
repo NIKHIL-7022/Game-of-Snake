@@ -1,44 +1,63 @@
 # Game-of-Snake
 
-**Author:** Prasanth
+**Author:** Nikhil Varma  
+**Project Type:** Classic Snake Game
 
-## About
-Game-of-Snake is a classic Snake game implementation. The player controls a snake that moves around the screen, eats food to grow, and must avoid colliding with walls or itself.
+## 📝 Overview
+Game-of-Snake is a simple and engaging implementation of the classic Snake game. The objective is straightforward — control the snake, eat the food, grow in size, and avoid colliding with the walls or your own tail.
 
-This project has been adapted and edited to belong to **Prasanth** (previously from a friend's project). All references and metadata have been updated to reflect this.
+This repository is tailored and customized specifically for **Prasanth**, including updated metadata and documentation.
 
-## Features
-- Moveable snake controlled by keyboard
-- Food spawning and score tracking
-- Increasing difficulty as the snake grows
-- Cross-platform (run with Python / HTML / or local executable depending on the included implementation)
+## ✨ Features
+- Smooth snake movement  
+- Random food generation  
+- Score tracking  
+- Increasing difficulty as snake grows  
+- Clean and easy-to-understand codebase  
+- Cross-platform compatibility (Python / HTML / JS depending on your project files)
 
-## How to run
-Depending on the implementation included in this repository, one of the following may apply:
+## 🎮 Controls
 
-### Python (Pygame)
-1. Install requirements:
+| Action      | Key               |
+|-------------|-------------------|
+| Move Up     | ↑ Arrow / W       |
+| Move Down   | ↓ Arrow / S       |
+| Move Left   | ← Arrow / A       |
+| Move Right  | → Arrow / D       |
+| Exit        | ESC / Close Window|
+
+## 🚀 How to Run
+
+### If Python (Pygame version):
+1. Install dependencies:
+   ```bash
+   pip install pygame
+   ```
+2. Run the game:
+   ```bash
+   python main.py
+   ```
+
+### If HTML / JavaScript version:
+Open the file:
 ```
-pip install pygame
+index.html
 ```
-2. Run:
+in any browser.
+
+## 📁 Project Structure
 ```
-python main.py
+Game-of-Snake/
+│── main.py / index.html
+│── assets/
+│── README.md
+│── other project files…
 ```
 
-### HTML/JavaScript
-Open `index.html` in your browser.
+## 📜 License
+This project is for educational and personal use.  
+Feel free to modify and improve it as needed.
 
-### Other
-Check the project files for specific instructions (e.g., platform-specific scripts or executables).
-
-## Controls
-- Arrow keys or WASD to move the snake.
-- Close the window or press ESC to exit.
-
-## License
-Use this project responsibly. This repository does not transfer patent or licensing rights. Keep or update the license file as needed.
-
----
-
-> Project prepared and edited by **Prasanth** — converted and packaged as *Game-of-Snake*.
+## 👤 Author
+**Nikhil Varma**  
+Owner & Maintainer of the Game-of-Snake project.
